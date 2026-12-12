@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Katalog produk KUELO - Kue Lokal Nusantara.">
+    <title>KUELO | Katalog Produk</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Navigasi utama">
+            <a class="brand" href="beranda.html" aria-label="KUELO - Beranda">
+                <img src="images/logo-kuelo.png" alt="Logo KUELO Kue Lokal Nusantara">
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Buka menu" aria-expanded="false">
+                <img src="images/social/menu-mobile.png" alt="">
+            </button>
+
+            <div class="nav-links">
+                <a class="nav-link" href="beranda.html">Beranda</a>
+                <a class="nav-link active" href="katalog.html">Katalog</a>
+                <a class="nav-link" href="informasi.html">Informasi</a>
+                <button class="nav-cart-button" id="openCartButton" type="button" aria-label="Buka keranjang belanja">
+                    <img src="images/social/keranjang.png" alt="">
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <a class="nav-contact" href="https://wa.me/6282386757767" target="_blank" rel="noopener">
+                    Hubungi Kami <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="page-heading">
+            <div class="container">
+
+                <h1>Produk <span>KUELO</span></h1>
+                <p>Aneka kue dan jajanan lokal untuk menemani harimu.</p>
+                <span class="heading-decoration heading-decoration-left" aria-hidden="true"></span>
+                <span class="heading-decoration heading-decoration-right" aria-hidden="true"></span>
+            </div>
+        </section>
+
+        <section class="section catalog-section container">
+<div class="catalog-tools">
+                <label class="search-box">
+                    <span class="search-icon" aria-hidden="true">⌕</span>
+                    <input id="productSearch" type="search" placeholder="Cari nama produk..." aria-label="Cari produk">
+                </label>
+
+                <div class="filter-buttons" aria-label="Filter kategori produk">
+                    <button class="filter-button active" type="button" data-filter="semua">Semua</button>
+                    <button class="filter-button" type="button" data-filter="manis">Manis</button>
+                    <button class="filter-button" type="button" data-filter="asin">Asin</button>
+                </div>
+            </div>
+
+            <div class="product-grid catalog-grid" id="catalogGrid">
+                <article class="product-card catalog-card"
+                    data-category="asin"
+                    data-name="risoles"
+                    data-price="Rp1.000/pcs"
+                    data-description="Jajanan gurih dengan kulit lembut. Dikemas menggunakan Plastik Mika. Hubungi KUELO untuk menanyakan informasi isian dan ketersediaan produk.">
+                    <div class="product-image-wrap">
+                        <img src="images/risoles.png" alt="Risoles KUELO">
+                        <span class="category-label">Asin</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Risoles</h3>
+                        <p>Jajanan gurih dengan kulit lembut. Dikemas menggunakan Plastik Mika.</p>
+                        <strong class="product-price">Rp1.000/pcs</strong>
+                        <div class="product-actions">
+                            <button class="button button-outline detail-button" type="button">Detail</button>
+                            <button class="button button-primary add-cart-button" type="button" data-add-product="Risoles" aria-label="Tambahkan Risoles ke keranjang" title="Tambahkan ke keranjang"><img src="images/social/keranjang.png" alt=""></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card catalog-card"
+                    data-category="asin"
+                    data-name="pastel"
+                    data-price="Rp1.000/pcs"
+                    data-description="Camilan gurih dengan kulit renyah. Dikemas menggunakan Plastik Mika. Hubungi KUELO untuk menanyakan informasi isian dan ketersediaan produk.">
+                    <div class="product-image-wrap">
+                        <img src="images/pastel.png" alt="Pastel KUELO">
+                        <span class="category-label">Asin</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Pastel</h3>
+                        <p>Camilan gurih dengan kulit renyah. Dikemas menggunakan Plastik Mika.</p>
+                        <strong class="product-price">Rp1.000/pcs</strong>
+                        <div class="product-actions">
+                            <button class="button button-outline detail-button" type="button">Detail</button>
+                            <button class="button button-primary add-cart-button" type="button" data-add-product="Pastel" aria-label="Tambahkan Pastel ke keranjang" title="Tambahkan ke keranjang"><img src="images/social/keranjang.png" alt=""></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card catalog-card"
+                    data-category="asin"
+                    data-name="martabak mini"
+                    data-price="Rp1.000/pcs"
+                    data-description="Martabak dalam ukuran kecil. Dikemas menggunakan Plastik Mika. Hubungi KUELO untuk menanyakan informasi isian dan ketersediaan produk.">
+                    <div class="product-image-wrap">
+                        <img src="images/martabak-mini.png" alt="Martabak Mini KUELO">
+                        <span class="category-label">Asin</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Martabak Mini</h3>
+                        <p>Martabak dalam ukuran kecil. Dikemas menggunakan Plastik Mika.</p>
+                        <strong class="product-price">Rp1.000/pcs</strong>
+                        <div class="product-actions">
+                            <button class="button button-outline detail-button" type="button">Detail</button>
+                            <button class="button button-primary add-cart-button" type="button" data-add-product="Martabak Mini" aria-label="Tambahkan Martabak Mini ke keranjang" title="Tambahkan ke keranjang"><img src="images/social/keranjang.png" alt=""></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card catalog-card"
+                    data-category="manis"
+                    data-name="dadar gulung"
+                    data-price="Rp1.000/pcs"
+                    data-description="Kue tradisional dengan aroma pandan. Dikemas menggunakan Plastik Mika. Hubungi KUELO untuk menanyakan informasi isian dan ketersediaan produk.">
+                    <div class="product-image-wrap">
+                        <img src="images/dadar-gulung.png" alt="Dadar Gulung KUELO">
+                        <span class="category-label">Manis</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Dadar Gulung</h3>
+                        <p>Kue tradisional dengan aroma pandan. Dikemas menggunakan Plastik Mika.</p>
+                        <strong class="product-price">Rp1.000/pcs</strong>
+                        <div class="product-actions">
+                            <button class="button button-outline detail-button" type="button">Detail</button>
+                            <button class="button button-primary add-cart-button" type="button" data-add-product="Dadar Gulung" aria-label="Tambahkan Dadar Gulung ke keranjang" title="Tambahkan ke keranjang"><img src="images/social/keranjang.png" alt=""></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card catalog-card"
+                    data-category="asin"
+                    data-name="lemper"
+                    data-price="Rp1.500/pcs"
+                    data-description="Jajanan tradisional berbungkus daun pisang. Dikemas menggunakan Plastik Mika. Hubungi KUELO untuk menanyakan informasi isian dan ketersediaan produk.">
+                    <div class="product-image-wrap">
+                        <img src="images/lemper.png" alt="Lemper KUELO">
+                        <span class="category-label">Asin</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Lemper</h3>
+                        <p>Jajanan tradisional berbungkus daun pisang. Dikemas menggunakan Plastik Mika.</p>
+                        <strong class="product-price">Rp1.500/pcs</strong>
+                        <div class="product-actions">
+                            <button class="button button-outline detail-button" type="button">Detail</button>
+                            <button class="button button-primary add-cart-button" type="button" data-add-product="Lemper" aria-label="Tambahkan Lemper ke keranjang" title="Tambahkan ke keranjang"><img src="images/social/keranjang.png" alt=""></button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <p class="empty-message" id="emptyMessage" hidden>Produk tidak ditemukan.</p>
+        </section>
+
+        <dialog class="product-modal" id="productModal" aria-labelledby="modalTitle">
+            <button class="modal-close" type="button" aria-label="Tutup detail">×</button>
+            <div class="modal-content">
+                <div class="modal-image-wrap">
+                    <img id="modalImage" src="" alt="">
+                </div>
+                <div class="modal-copy">
+                    <h2 id="modalTitle">Nama Produk</h2>
+                    <strong class="modal-price" id="modalPrice"></strong>
+                    <p id="modalDescription"></p>
+
+                    <p class="modal-general-description">
+                        Kami menyediakan berbagai pilihan kue jajanan tradisional dan kekinian dengan cita rasa yang lezat dan harga terjangkau. Cocok untuk camilan, acara keluarga, rapat, arisan, maupun berbagai kegiatan lainnya.
+                    </p>
+
+                    <div class="modal-order-rules">
+                        <h3>Ketentuan Pemesanan</h3>
+                        <ul>
+                            <li>Minimal pemesanan: 50 pcs per produk.</li>
+                            <li>Pemesanan berlaku untuk satu jenis produk dengan minimal 50 pcs.</li>
+                            <li>Silakan pilih produk yang tersedia di toko kami.</li>
+                            <li>Pastikan jumlah pesanan sudah sesuai sebelum checkout.</li>
+                        </ul>
+                    </div>
+
+                    <button class="button button-primary" id="modalAddCart" type="button">Tambah ke Keranjang <span aria-hidden="true">→</span></button>
+                </div>
+            </div>
+        </dialog>
+
+        <dialog class="cart-modal" id="cartModal" aria-labelledby="cartTitle">
+            <button class="modal-close" id="closeCartButton" type="button" aria-label="Tutup keranjang">×</button>
+            <div class="cart-modal-inner">
+                <div class="cart-heading">
+                    <span class="cart-heading-icon"><img src="images/social/keranjang.png" alt=""></span>
+                    <div><h2 id="cartTitle">Keranjang Belanja</h2><p>Periksa produk dan jumlah pesananmu.</p></div>
+                </div>
+                <div class="cart-items" id="cartItems" aria-live="polite"></div>
+                <p class="cart-empty" id="cartEmpty">Keranjangmu masih kosong. Yuk, pilih produk KUELO terlebih dahulu.</p>
+                <div class="cart-total-row"><span>Total Pesanan</span><strong id="cartTotal">Rp0</strong></div>
+                <p class="cart-note">Minimal pemesanan adalah 50 pcs untuk setiap jenis produk.</p>
+                <button class="button button-primary cart-checkout-button" id="continueCheckoutButton" type="button" disabled>Lanjut ke Checkout <span aria-hidden="true">→</span></button>
+            </div>
+        </dialog>
+
+        <dialog class="checkout-modal" id="checkoutModal" aria-labelledby="checkoutTitle">
+            <button class="modal-close" id="closeCheckoutButton" type="button" aria-label="Tutup checkout">×</button>
+            <div class="checkout-inner">
+                <h2 id="checkoutTitle">Informasi Pemesanan</h2>
+                <p class="checkout-intro">Lengkapi data berikut sebelum melanjutkan pesanan ke WhatsApp.</p>
+                <form id="checkoutForm">
+                    <label for="customerName">Nama lengkap</label>
+                    <input id="customerName" name="customerName" type="text" placeholder="Masukkan nama kamu" required maxlength="100">
+                    <label for="customerPhone">Nomor WhatsApp</label>
+                    <input id="customerPhone" name="customerPhone" type="tel" placeholder="Contoh: 0823xxxxxxxx" required maxlength="20">
+                    <label for="customerAddress">Alamat / lokasi pengambilan</label>
+                    <textarea id="customerAddress" name="customerAddress" rows="3" placeholder="Tuliskan alamat atau lokasi pengambilan" required maxlength="500"></textarea>
+                    <label for="orderNotes">Catatan pesanan <span>(opsional)</span></label>
+                    <textarea id="orderNotes" name="orderNotes" rows="2" placeholder="Contoh: Pesanan untuk hari Jumat"></textarea>
+                    <div class="checkout-summary" id="checkoutSummary"></div>
+                    <p class="checkout-status" id="checkoutStatus" role="status" aria-live="polite"></p>
+                    <button class="button button-primary checkout-submit" id="submitOrderButton" type="submit">Simpan Pesanan & Lanjut ke WhatsApp</button>
+                </form>
+            </div>
+        </dialog>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-decoration" aria-hidden="true"></div>
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="footer-logo-text">KUELO</span>
+                <p>Kue Lokal Nusantara</p>
+            </div>
+
+            <p class="copyright">
+                © <span class="year"></span> KUELO. Semua hak dilindungi.
+            </p>
+
+            <div class="footer-social" aria-label="Media sosial KUELO">
+                <a href="https://instagram.com/kuelo.pku" target="_blank" rel="noopener">Instagram</a>
+                <a href="https://tiktok.com/@kuelo.pku" target="_blank" rel="noopener">TikTok</a>
+                <a href="https://wa.me/6282386757767" target="_blank" rel="noopener">WhatsApp</a>
+                <a href="https://facebook.com/" target="_blank" rel="noopener">Facebook</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
